@@ -14,6 +14,8 @@ from app.interfaces.rest.admin_incident import router as admin_incident_router
 from app.interfaces.rest.analysis import router as analysis_router
 from app.interfaces.rest.internal_incident import router as internal_incident_router
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app):
     settings = Settings()
